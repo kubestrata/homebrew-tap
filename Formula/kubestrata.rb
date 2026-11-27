@@ -9,23 +9,23 @@ class Kubestrata < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/kubestrata/kubestrata/releases/download/v0.1.2/kubestrata_0.1.2_darwin_arm64.tar.gz"
-      sha256 "39ff6a1044ae8a6552bf146f8590ce292a1b352b108990a94256e9b288aff795"
+      url "https://github.com/kubestrata/kubestrata/releases/download/v0.1.3/kubestrata_0.1.3_darwin_arm64.tar.gz"
+      sha256 "81d7d13d301d9da1cc53945ad4f58f7a9a649b2f35374047f761bb8965d82b1d"
     end
     on_intel do
-      url "https://github.com/kubestrata/kubestrata/releases/download/v0.1.2/kubestrata_0.1.2_darwin_amd64.tar.gz"
-      sha256 "9c5f9c6d83a282fa0832764f0b16be517d29269bffa3226216faf02f0793c421"
+      url "https://github.com/kubestrata/kubestrata/releases/download/v0.1.3/kubestrata_0.1.3_darwin_amd64.tar.gz"
+      sha256 "f71434ea3920e4ccdde46203c552c4c8264e97979355be5f8d72eec598275ac2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/kubestrata/kubestrata/releases/download/v0.1.2/kubestrata_0.1.2_linux_arm64.tar.gz"
-      sha256 "1a198a98eb3163afe1d94efe2a21b00284ca8e352ef703b9b57837c69142f7f2"
+      url "https://github.com/kubestrata/kubestrata/releases/download/v0.1.3/kubestrata_0.1.3_linux_arm64.tar.gz"
+      sha256 "4eb3162f010bd9f32bccb0072b075fc96cd3399bc0bec94af22f488f128e0bfb"
     end
     on_intel do
-      url "https://github.com/kubestrata/kubestrata/releases/download/v0.1.2/kubestrata_0.1.2_linux_amd64.tar.gz"
-      sha256 "9da529bd4b802b1003eee6a36864bd950332d13ce1a36857b0552e4a468c17ac"
+      url "https://github.com/kubestrata/kubestrata/releases/download/v0.1.3/kubestrata_0.1.3_linux_amd64.tar.gz"
+      sha256 "66090a171251ae2306041f2842027cb473bdebcb739f25e301bf342259588af9"
     end
   end
 
